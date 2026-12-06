@@ -1,10 +1,14 @@
-# Benchmarking Adaptive Pool Policy from an LP’s Perspective
+# A Virtual LP Portfolio Benchmark for Adaptive Pool Policy
+
+We propose a **virtual benchmark portfolio** that answers a practical question: what fee income would the same hypothetical $10,000 LP position have earned in each pool? We place it on paper in an ADPP pool and a conventional fixed-fee pool over the same dates and ±5% price range. We then replay **each pool’s actual on-chain price path, swap by swap, using the trade sizes and directional LP fee rates observed at execution**. No capital is deployed.
+
+The price path tells us when and where the virtual position was active. The volume traded and the LP fee charged on each in-range segment determine the fees available to share. The competing liquidity at that price determines how much fee income we attribute to the virtual position. Summing those amounts produces a simulated fee-income history for each pool. This first comparison treats the position as a marginal LP and scales the result to $10,000, an important assumption for shallow pools.
 
 An LP who chooses a trading pair and a price range has already made an exposure decision. The question I’d like to test is **whether adaptive pool policy (ADPP) earns that LP more in swap fees while allowing the pool price to converge promptly with the market**. My proposed primary benchmark is the same LP strategy in a conventional fixed-fee pool. Holding the two tokens is a useful secondary comparison for someone deciding whether to provide liquidity at all.
 
-## A standard $10,000 LP position
+## Defining the virtual portfolio
 
-Imagine placing $10,000 in each of two ETH/cbBTC pools at the same time. One uses ADPP, which can adjust directional fees and tradable price bounds as the market moves. The other charges a fixed swap fee. We choose the comparison pool and its fee tier before looking at the results, ideally on the same chain with the same tokens.
+Take two ETH/cbBTC pools as an example. One uses ADPP, which can adjust directional fees and tradable price bounds as the market moves. The other charges a fixed swap fee. We choose the comparison pool and its fee tier before looking at the results, ideally on the same chain with the same tokens.
 
 At entry, we take one external market price and give both positions the same **±5% LP range** around it. If ETH trades at 0.030 cbBTC, both positions cover approximately 0.0285–0.0315 cbBTC per ETH. We round outward to each pool’s permitted ticks and record the exact boundaries. Using the same external price matters if one pool is already trading away from the market at entry.
 
