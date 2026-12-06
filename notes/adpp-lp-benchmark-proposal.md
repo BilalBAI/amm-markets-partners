@@ -4,7 +4,13 @@ We propose a **virtual benchmark portfolio** that answers a practical question: 
 
 The price path tells us when and where the virtual position was active. The volume traded and the LP fee charged on each in-range segment determine the fees available to share. The competing liquidity at that price determines how much fee income we attribute to the virtual position. Summing those amounts produces a simulated fee-income history for each pool. This first comparison treats the position as a marginal LP and scales the result to $10,000, an important assumption for shallow pools.
 
-An LP who chooses a trading pair and a price range has already made an exposure decision. The question I’d like to test is **whether adaptive pool policy (ADPP) earns that LP more in swap fees while allowing the pool price to converge promptly with the market**. My proposed primary benchmark is the same LP strategy in a conventional fixed-fee pool. Holding the two tokens is a useful secondary comparison for someone deciding whether to provide liquidity at all.
+## Why use a virtual portfolio benchmark?
+
+**Holding (HODL) answers an allocation question.** An investor can compare an LP position’s ending wealth, including fees and its changing token mix, with the value of simply holding the starting ETH and cbBTC. That comparison is useful when deciding whether to provide liquidity at all. Once an LP has chosen a pair, a range, and a holding period, the question becomes more specific: how much swap fee income would that same strategy have earned under adaptive pool policy (ADPP) and in a conventional fixed-fee pool?
+
+**A pool-wide APR averages over other LPs’ range choices.** Suppose a pool holds $1 million throughout a day, $900,000 stays out of range, and the remaining $100,000 earns all $100 of that day’s LP swap fees. Dividing fees by total pool capital gives **1 basis point** for the day. The active capital earned **10 basis points** in aggregate. Both figures are valid, but neither tells us what our particular ±5% position earned. Its share depends on where trades occurred and how much competing liquidity was active at those prices.
+
+**Timing matters, too.** Uniswap describes the APR shown in its Token Details pool list as a one-day annualized figure. One busy day can dominate that number even if our position spent most of the week out of range. Uniswap Explore also lists rewards APR separately, so we keep incentives separate from swap fees. The virtual portfolio puts both pools on the same clock and counts only the fees attributable to our chosen range over that window. [Uniswap Token Details](https://support.uniswap.org/hc/en-us/articles/9818052307341-What-is-the-Token-Details-page) · [Uniswap Explore](https://support.uniswap.org/hc/en-us/articles/9818094509453-How-to-use-the-Uniswap-Explore-page)
 
 ## Defining the virtual portfolio
 
