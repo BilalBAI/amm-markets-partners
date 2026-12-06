@@ -1,4 +1,4 @@
-# A Virtual LP Portfolio Benchmark for Adaptive Pool Policy
+# A Virtual LP Portfolio Benchmark for Comparing Uniswap Pools
 
 We propose a **virtual benchmark portfolio** that answers a practical question: what fee income would the same hypothetical $10,000 LP position have earned in each pool? We place it on paper in an ADPP pool and a conventional fixed-fee pool over the same dates and a fixed ±10% LP range. We then replay **each pool’s actual on-chain price path, swap by swap, using the trade sizes and directional LP fee rates observed at execution**. No capital is deployed.
 
