@@ -4,21 +4,30 @@ We operate as a flat team. Five functions work together to grow liquidity, attra
 
 ## Structure
 
-Connections show collaboration between functions, not reporting lines.
+Connections show collaboration, not reporting lines. Blue rectangles represent internal functions; amber rounded boxes represent external partners.
 
 ```mermaid
 flowchart TB
+    LP(["LPs / Liquidity Providers"])
+    DEX(["DEX Aggregators"])
     BD["Business Development & Partnerships"]
     TR["Trading Research & Pool Strategy"]
     AI["AI Engineering & Applied Research"]
     PP["Product & Platform Engineering"]
     IP["Infrastructure & Protocol Engineering"]
+    LP <-->|"Product communication, liquidity and feedback"| BD
+    DEX <-->|"Partnerships, integrations and real user flow"| BD
     BD <-->|"Client needs and market feedback"| TR
     TR <-->|"Research, models and validation"| AI
     BD <-->|"Onboarding and integrations"| PP
     IP -->|"Data, compute and execution"| TR
     IP -->|"Data and compute"| AI
     IP -->|"APIs and deployment"| PP
+
+    classDef internal fill:#EAF2F8,stroke:#245A81,color:#16354B
+    classDef external fill:#FFF3D6,stroke:#B7791F,color:#6B430E,stroke-width:2px,stroke-dasharray:5 3
+    class BD,TR,AI,PP,IP internal
+    class LP,DEX external
 ```
 
 ## 1. Business Development & Partnerships
