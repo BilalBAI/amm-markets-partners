@@ -37,6 +37,7 @@ flowchart TB
 - Explain the product to LPs and build lasting relationships.
 - Work with DEX aggregators, wallets, and trading platforms on integrations.
 - Identify customized-pool opportunities and bring client feedback to research and engineering.
+- Conduct quantitative and qualitative analysis of trading research and platform capabilities against market needs, and provide actionable recommendations to both teams.
 
 **Success:** Retained liquidity, completed integrations, and sustained real user flow.
 
