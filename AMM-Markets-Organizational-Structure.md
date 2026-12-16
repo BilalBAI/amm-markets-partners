@@ -1,17 +1,18 @@
 # AMM Markets — Organizational Structure
 
-Five functions work together to grow liquidity, attract real user flow, and improve pool performance. Early team members may cover multiple functions, with a clear owner for each.
+We operate as a flat team. Five functions work together to grow liquidity, attract real user flow, and improve pool performance. Early team members may cover multiple functions, with a clear owner for each.
 
 ## Structure
 
+Connections show collaboration between functions, not reporting lines.
+
 ```mermaid
 flowchart TB
-    L["Project Lead / Core Partners"]
-    L --> BD["Business Development & Partnerships"]
-    L --> TR["Trading Research & Pool Strategy"]
-    L --> AI["AI Engineering & Applied Research"]
-    L --> PP["Product & Platform Engineering"]
-    L --> IP["Infrastructure & Protocol Engineering"]
+    BD["Business Development & Partnerships"]
+    TR["Trading Research & Pool Strategy"]
+    AI["AI Engineering & Applied Research"]
+    PP["Product & Platform Engineering"]
+    IP["Infrastructure & Protocol Engineering"]
     BD <-->|"Client needs and market feedback"| TR
     TR <-->|"Research, models and validation"| AI
     BD <-->|"Onboarding and integrations"| PP
@@ -82,4 +83,4 @@ Trading Research owns strategy objectives and risk limits; AI Engineering owns m
 - **Infrastructure → All teams:** Supply dependable data, compute, APIs, and execution.
 - **Feedback loop:** Client needs → research → implementation → testing → rollout → performance review.
 
-The Project Lead / Core Partners set priorities and allocate resources. Each initiative has one owner; teams review progress and risks weekly. Material production changes require testing, responsible-owner approval, and a recovery plan. Commercial commitments must reflect validated capabilities.
+Priorities and resource allocation are agreed collaboratively by the team. Each initiative has one owner; teams review progress and risks weekly. Material production changes require testing, responsible-owner approval, and a recovery plan. Commercial commitments must reflect validated capabilities.
