@@ -59,11 +59,23 @@ AI 可以快速分析信息、提出决策，但要参与经济活动，还需�
 
 ### 4. 这不只是加密行业内部的设想
 
-国际清算银行已把代币化货币、存款、证券和共同可编程平台，作为下一代金融体系的重要研究方向。[3]
+传统金融机构已经从讨论走向实际产品与基础设施建设。以下案例覆盖了**基金、股票、证券托管和银行存款**，说明变化正在沿金融体系的不同环节展开。
 
-这不代表所有金融活动都会迁移到以太坊。更现实的前景是，公共链、机构网络和传统系统长期共存。
+*案例核对日期：2026 年 12 月 17 日。各产品的投资者资格、转让权限和法律结构不同。*
 
-**随着更多资产进入可编程网络，它们需要可靠的流动性、定价和交易机制。**
+| 领域与案例 | 已经发生了什么 | 为什么重要 |
+|---|---|---|
+| **基金：BlackRock BUIDL** | BlackRock 已推出 BUIDL，将基金份额代币化，最初发行于以太坊。[官方发布](https://securitize.io/learn/press/blackrock-launches-first-tokenized-fund-buidl-on-the-ethereum-network) | 大型资产管理机构正在把传统投资产品带入公共区块链。 |
+| **股票：Kraken / xStocks** | Kraken 向部分司法辖区的合资格客户提供由底层股票或 ETF 支持的代币化产品。它们提供价格敞口，不等于直接持有公司股票，也不附带股东投票权。[产品说明](https://www.kraken.com/legal/xstocks) | 股票相关资产开始通过链上形式流转，但必须区分代币代表的具体权利。 |
+| **市场基础设施：DTCC / DTC** | DTCC 的代币化服务于 2026 年 10 月 28 日上线。在 SEC 不采取行动函规定的条件下，合资格 DTC 参与者可将部分托管资产的证券权益代币化。[官方说明](https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub) | 变化已深入证券托管与交易后基础设施，而不仅是新增一个交易界面。 |
+| **银行存款：J.P. Morgan / Kinexys** | JPM Coin 存款代币从 Base 扩展至以太坊，2026 年 10 月公告面向机构客户上线。它代表银行存款，而非向所有人开放的稳定币。[官方公告](https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum) | 公共区块链开始承载商业银行存款，为机构链上活动提供资金结算工具。 |
+| **企业资金管理：HSBC** | HSBC 在香港推出代币化存款服务后扩展至新加坡，并为蚂蚁国际完成两地之间的美元跨境交易，支持全天候实时结算。[官方公告](https://www.about.hsbc.com.sg/news-and-media/hsbc-introduces-cross-border-tokenised-deposit-service-in-singapore) | 区块链也在改善真实企业的跨境资金调拨和流动性管理。 |
+
+国际清算银行也将代币化货币、存款、证券和共同可编程平台列为下一代金融体系的重要方向。[3]
+
+**共同趋势是：资产端、资金端和结算基础设施都在变得可编程。** 但这些系统并非全部去中心化，也不一定相互连通或允许接入开放的 DeFi；公共链、机构网络和传统系统仍会长期共存。
+
+对 AMM Markets 而言，这些案例不是现有合作关系，也不意味着上述资产能直接进入我们的池子。它们说明一个长期机会：**当更多可交易资产与资金进入可编程网络，连接它们的流动性、定价和执行机制将更加重要。**
 
 ### 5. 从资产上链，到形成市场：AMM 的作用
 
@@ -171,11 +183,23 @@ Programmable asset networks offer more consistent interfaces through which AI ca
 
 ### 4. This extends beyond the crypto industry
 
-The Bank for International Settlements has identified tokenized money, deposits, securities, and shared programmable platforms as important directions for the next-generation financial system.[3]
+Traditional financial institutions are moving from discussion to products and infrastructure. Examples now span **funds, equities, securities custody, and bank deposits**, showing that the shift reaches several layers of finance.
 
-This does not mean all financial activity will move to Ethereum. Public blockchains, institutional networks, and traditional systems are more likely to coexist.
+*Examples checked on 17 December 2026. Investor eligibility, transfer permissions, and legal structures differ across products.*
 
-**As more assets enter programmable networks, they need reliable liquidity, pricing, and trading mechanisms.**
+| Area and example | What has happened | Why it matters |
+|---|---|---|
+| **Funds: BlackRock BUIDL** | BlackRock launched BUIDL with tokenized fund shares, initially issued on Ethereum. [Official announcement](https://securitize.io/learn/press/blackrock-launches-first-tokenized-fund-buidl-on-the-ethereum-network) | Major asset managers are bringing traditional investment products onto public blockchains. |
+| **Equities: Kraken / xStocks** | Kraken offers eligible clients in selected jurisdictions tokens backed by underlying stocks or ETFs. These provide price exposure, not direct ownership of company shares or shareholder voting rights. [Product disclosure](https://www.kraken.com/legal/xstocks) | Equity-linked assets can move on-chain, although the rights represented by each token must be understood. |
+| **Market infrastructure: DTCC / DTC** | DTCC launched its tokenization service on 28 October 2026. Under conditions specified in an SEC no-action letter, eligible DTC participants can tokenize security entitlements relating to selected custodied assets. [Official overview](https://www.dtcc.com/products-and-services/digital-assets/tokenization/hub) | Adoption is reaching securities custody and post-trade infrastructure, beyond new trading interfaces. |
+| **Bank deposits: J.P. Morgan / Kinexys** | JPM Coin expanded from Base to Ethereum, with institutional availability announced in October 2026. It is a bank deposit token, not a stablecoin open to everyone. [Official announcement](https://www.jpmorgan.com/payments/newsroom/jpm-coin-live-on-ethereum) | Commercial bank deposits on public blockchains provide a cash-settlement tool for institutional activity. |
+| **Corporate treasury: HSBC** | HSBC extended its Tokenised Deposit Service from Hong Kong to Singapore and completed cross-border USD transactions for Ant International, supporting round-the-clock real-time settlement. [Official announcement](https://www.about.hsbc.com.sg/news-and-media/hsbc-introduces-cross-border-tokenised-deposit-service-in-singapore) | Blockchain is also improving practical cross-border treasury and liquidity-management workflows. |
+
+The Bank for International Settlements likewise identifies tokenized money, deposits, securities, and shared programmable platforms as important directions for the next-generation financial system.[3]
+
+**The common direction is that assets, money, and settlement infrastructure are becoming programmable.** These systems are not all decentralized, interoperable, or accessible to open DeFi. Public blockchains, institutional networks, and traditional systems will continue to coexist.
+
+For AMM Markets, these examples are not existing partnerships or a claim that these assets can enter our pools today. They illustrate a longer-term opportunity: **as more tradable assets and money enter programmable networks, the liquidity, pricing, and execution mechanisms connecting them become increasingly important.**
 
 ### 5. From On-Chain Assets to Functioning Markets: The Role of AMMs
 
