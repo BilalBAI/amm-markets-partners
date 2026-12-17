@@ -65,9 +65,13 @@ AI 可以快速分析信息、提出决策，但要参与经济活动，还需�
 
 **随着更多资产进入可编程网络，它们需要可靠的流动性、定价和交易机制。**
 
-### 5. AMM 是什么？
+### 5. 从资产上链，到形成市场：AMM 的作用
 
-**AMM（Automated Market Maker，自动化做市商）是按照数学规则运行的资产兑换池。**
+把资产放到区块链上，只解决了记录和转移的问题。要让这些资产真正成为可交易的市场，还需要回答：**谁来提供流动性？价格如何形成？交易如何完成？**
+
+传统市场通常通过订单簿汇集买卖报价，由做市商和其他参与者提供流动性。在可编程的链上环境里，还可以采用另一种方式：**让投资者提供资产，由公开的数学规则组织流动性并执行兑换。** 这就是 AMM（Automated Market Maker，自动化做市商）。
+
+其中有两类参与者：
 
 - **LP（Liquidity Provider，流动性提供者）：** 提供资产供交易使用，并收取手续费。
 - **Swapper（交易者）：** 与池子交换资产，并支付交易费用。
@@ -173,9 +177,13 @@ This does not mean all financial activity will move to Ethereum. Public blockcha
 
 **As more assets enter programmable networks, they need reliable liquidity, pricing, and trading mechanisms.**
 
-### 5. What is an AMM?
+### 5. From On-Chain Assets to Functioning Markets: The Role of AMMs
 
-An **Automated Market Maker (AMM)** is an asset-exchange pool governed by mathematical rules.
+Putting assets on a blockchain addresses how they are recorded and transferred. To create functioning markets for those assets, we still need to answer: **Who provides liquidity? How are prices formed? How are trades executed?**
+
+Traditional markets typically use order books to bring together buy and sell quotes, with market makers and other participants supplying liquidity. In a programmable on-chain environment, another approach is possible: **investors supply assets, while transparent mathematical rules organize liquidity and execute exchanges.** This is an Automated Market Maker (AMM).
+
+There are two main types of participants:
 
 - **Liquidity providers (LPs)** supply assets for trading and earn fees.
 - **Swappers** exchange assets with the pool and pay transaction fees.
