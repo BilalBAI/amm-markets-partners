@@ -10,7 +10,7 @@ Connections show collaboration, not reporting lines. Blue rectangles represent i
 flowchart TB
     LP(["LPs / Liquidity Providers"])
     DEX(["DEX Aggregators"])
-    BD["Business Development & Partnerships"]
+    BD["Business Development & Market Intelligence"]
     TR["Trading Research & Pool Strategy"]
     AI["AI Engineering & Applied Research"]
     PP["Product & Platform Engineering"]
@@ -30,7 +30,7 @@ flowchart TB
     class LP,DEX external
 ```
 
-## 1. Business Development & Partnerships
+## 1. Business Development & Market Intelligence
 
 **Goal:** Attract and retain LP liquidity, and bring real user trading flow to our pools.
 
